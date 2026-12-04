@@ -1,0 +1,14 @@
+interface:
+  display_name: Cinema LAND-IA · Landing visual em PDF
+  short_description: Crie landings originais em PDF a partir de vídeos e referências
+  default_prompt: Use $criar-landing-video-pdf para criar uma landing visual original
+    em PDF estático a partir do vídeo, das capturas ou do PDF de referência.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
